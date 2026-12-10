@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Independent Ruby on Rails development for SaaS and e-commerce teams. Features, integrations, and Rails modernization by Alex Vasyutin.">
+<title>Alex Vasyutin | Independent Rails Developer</title>
+<style>
+:root{color-scheme:light;--paper:#f6f4ed;--ink:#202720;--green:#203f32;--rule:#c9cec1;--lime:#e4f197}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.25em}
+a:focus-visible{outline:3px solid #9b4c2c;outline-offset:5px}
+.wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.5rem 0}
+.brand{display:inline-flex;align-items:center;gap:.7rem;text-decoration:none;font-weight:700}
+.mark{display:grid;place-items:center;width:2.5rem;height:2.5rem;border-radius:50%;background:var(--green);color:var(--lime);font:700 .9rem monospace}
+nav{display:flex;gap:clamp(.9rem,3vw,2rem);flex-wrap:wrap}
+nav a{text-decoration:none;font-size:.92rem}
+nav a:hover{text-decoration:underline}
+.hero{padding:clamp(3rem,9vw,7rem) 0;border-block:1px solid var(--rule)}
+.role{font:700 .85rem/1.5 monospace;letter-spacing:.075em;text-transform:uppercase;color:var(--green)}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.05em;line-height:1.03}
+h1{font-size:clamp(3rem,8vw,6.9rem);max-width:13ch;margin:.18em 0 .23em}
+h2{font-size:clamp(2.5rem,5vw,4.2rem);margin:0 0 .65em}
+h3{font-size:1.25rem;line-height:1.25;margin:0 0 .5em}
+p{margin:0 0 1rem;max-width:58ch}
+.hero p:not(.role){font-size:clamp(1.05rem,2vw,1.25rem)}
+.button{display:inline-block;padding:.7rem 1.15rem;background:var(--green);color:white;text-decoration:none;font-weight:650;border-radius:.3rem}
+.button:hover{text-decoration:underline}
+section:not(.hero){padding:clamp(2.8rem,6vw,5rem) 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.work{background:#e8ebdf}
+.work .grid{grid-template-columns:repeat(2,1fr)}
+article{border-top:1px solid var(--rule);padding:1.2rem 0}
+article p{margin:0}
+.contact{background:var(--green);color:white}
+.contact .button{background:var(--lime);color:var(--ink)}
+.contact-links{margin-top:1rem}
+footer{font-size:.9rem}
+@media(max-width:650px){.grid,.work .grid{grid-template-columns:1fr;gap:.35rem}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<a href="#home" class="brand"><span class="mark" aria-hidden="true">AV</span>Alex Vasyutin</a>
+<nav aria-label="Main navigation"><a href="#services">Services</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="hero wrap" id="home">
+<p class="role">Independent Ruby on Rails developer</p>
+<h1>Hands-on help for your Rails app.</h1>
+<p>I help SaaS and e-commerce teams ship features, connect the tools they rely on, and upgrade the Rails apps they already run.</p>
+<a class="button" href="#contact">Discuss your project ↗</a>
+</section>
+<section class="wrap" id="services">
+<h2>How I can help</h2>
+<div class="grid">
+<article><h3>Product development</h3><p>Add a workflow your customers or operations team needs. I can handle the Rails API, database changes, and the web interface.</p></article>
+<article><h3>API integrations</h3><p>Connect your app to the systems your team already uses. I build APIs, webhooks, and background jobs for tasks such as syncing orders and catalog data.</p></article>
+<article><h3>Rails upgrades and performance</h3><p>Plan a Ruby or Rails upgrade, work through dependency changes, and test the workflows your team relies on before release. I also help diagnose slow SQL queries and application bottlenecks.</p></article>
+</div>
+</section>
+<section class="work" id="work"><div class="wrap">
+<h2>Selected work</h2>
+<div class="grid">
+<article><h3>Rails 4 to Rails 7 upgrade</h3><p>I migrated a legacy Rails application from Rails 4 to Rails 7 and set up GitHub Actions to run tests and automate deployment. I used RSpec to check existing behavior during the upgrade.</p></article>
+<article><h3>Furnishing operations platform</h3><p>A furnishing business needed to keep its proposal, catalog, and order workflows in sync. I added batch catalog lookups, aligned proposal totals across systems, and built a background job to send order data to the order management system.</p></article>
+<article><h3>AI video ads prototype</h3><p>I built a Rails and React prototype that lets users try a second video model with the same prompt and reference image, then keep both results. I implemented private result storage and guarded against duplicate submissions.</p></article>
+</div>
+</div></section>
+<section class="wrap" id="about">
+<h2>About me</h2>
+<p>I’m Alex, a full-stack developer based in Ukraine. I’ve worked with Ruby on Rails since 2016. My stack includes PostgreSQL, Redis, Sidekiq, and React. I also work with AWS, Docker, and GitHub Actions.</p>
+</section>
+<section class="contact" id="contact"><div class="wrap">
+<h2>Let’s talk about your project.</h2>
+<p>Share what you want to ship or fix, and when you need it. We can start with one feature, integration, or upgrade.</p>
+<a class="button" href="mailto:vasyutin4@gmail.com">Email me</a>
+<p class="contact-links"><a href="mailto:vasyutin4@gmail.com">vasyutin4@gmail.com</a> · <a href="https://github.com/alexrvs">GitHub</a></p>
+</div></section>
+</main>
+<footer class="wrap"><span>Alex Vasyutin</span><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
